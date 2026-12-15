@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="210" viewBox="0 0 450 210">
+<title>DineDash</title>
+<rect width="450" height="210" rx="16" fill="#0b1c31"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="25" y="47" font-weight="700" font-size="30" fill="#f3f9ff">DineDash</text>
+<text x="25" y="80" font-size="19" fill="#b8d4f3">Databricks  /  Spark SQL  /  Power BI</text>
+<path d="M400 43l20 -20m-17 0h17v17" stroke="#70eee1" fill="none" stroke-width="3"/>
+</g>
+<g transform="translate(26 111)">
+<path d="M0 0H397M0 36H397M0 72H397" stroke="#1a3955"/>
+<path d="M0 6H65Q80 6 90 20T120 36H278Q300 36 310 20T340 6H397M0 66H65Q80 66 90 52T120 36H278Q300 36 310 52T340 66H397M0 36H397" stroke="#599eff" stroke-width="3" fill="none"/><rect x="124" y="20" width="32" height="32" rx="7" fill="#579aff"/><rect x="182" y="20" width="32" height="32" rx="7" fill="#64c9f8"/><rect x="240" y="20" width="32" height="32" rx="7" fill="#6af2df"/>
+</g></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260">
+<title>Chanakya Sree Harsha G · Data Engineering</title>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#081526"/><stop offset="1" stop-color="#102c48"/></linearGradient>
+ <linearGradient id="top" x2="1" y2="1"><stop stop-color="#72f8ee"/><stop offset="1" stop-color="#4280ff"/></linearGradient>
+ <g id="layer" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5">
+  <path d="M-100 0v14L0 64l100-50V0" fill="#0b2949"/>
+  <path d="M0 50v14M-100 0L0 -50 100 0 0 50Z" fill="currentColor" fill-opacity=".2"/>
+  <path d="M-50 -25L50 25M-50 25L50 -25M0 50v14" opacity=".5"/>
+ </g>
+</defs>
+<rect width="1000" height="260" rx="20" fill="url(#bg)"/>
+<path d="M500 0l520 260M500 260l520 -260M530 0l520 260M530 260l520 -260M560 0l520 260M560 260l520 -260M590 0l520 260M590 260l520 -260M620 0l520 260M620 260l520 -260M650 0l520 260M650 260l520 -260M680 0l520 260M680 260l520 -260M710 0l520 260M710 260l520 -260M740 0l520 260M740 260l520 -260M770 0l520 260M770 260l520 -260M800 0l520 260M800 260l520 -260M830 0l520 260M830 260l520 -260M860 0l520 260M860 260l520 -260M890 0l520 260M890 260l520 -260M920 0l520 260M920 260l520 -260M950 0l520 260M950 260l520 -260M980 0l520 260M980 260l520 -260M1010 0l520 260M1010 260l520 -260M1040 0l520 260M1040 260l520 -260" stroke="#6ccaff" opacity=".095"/>
+<g transform="translate(812 83)">
+ <use href="#layer" y="92" color="#5685ff"/>
+ <use href="#layer" y="46" color="#34c5fb"/>
+ <use href="#layer" color="#6df6ea"/>
+ <path fill="url(#top)" d="M-53 0L0 -27 53 0 0 27Z"/>
+ <g fill="none" stroke="#74f7e4" stroke-width="2">
+  <path d="M-220 -60L-100 0M100 92l92 46M0 -27V-83" opacity=".35"/>
+  <path d="M-220 -60L-100 0M100 92l92 46M0 -27V-83" stroke-dasharray="8 60">
+   <animate attributeName="stroke-dashoffset" from="68" to="0" dur="2s" repeatCount="indefinite"/>
+  </path>
+ </g>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="46" y="61" font-size="17" letter-spacing="3" font-weight="700" fill="#70eee1">DATA ENGINEERING</text>
+ <text x="43" y="131" font-size="49" font-weight="700" letter-spacing="-1.6" fill="#f3f9ff">Chanakya Sree Harsha G</text>
+ <text x="46" y="181" font-size="23" fill="#b3d2f4">Analytics   ·   Machine learning   ·   Software</text>
+ <text x="46" y="226" font-size="16" fill="#87a9cd">Hyderabad, India</text>
+</g>
+</svg>
