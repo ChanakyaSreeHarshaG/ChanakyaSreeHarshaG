@@ -54,8 +54,10 @@ I used Python and SQL to find missing values in operational records and validate
 
 ## Credentials
 
-| Issuer | Certificate (PDF) |
+| Issuer | Credential |
 | :--- | :--- |
+| Microsoft | [**Microsoft Certified: Fabric Data Engineer Associate**](https://learn.microsoft.com/en-gb/users/guddantichanakyasreeharsha-3798/credentials/certification/fabric-data-engineer-associate?tab=credentials-tab) · DP-700 |
+| Microsoft | [**Microsoft Certified: Power BI Data Analyst Associate**](https://learn.microsoft.com/en-us/users/guddantichanakyasreeharsha-3798/credentials/certification/data-analyst-associate?tab=credentials-tab) · PL-300 |
 | Oracle | [Oracle Cloud Infrastructure 2025 Data Science Professional](https://chanakyasreeharshag.github.io/Data%20Science%20Professional.pdf) |
 | NPTEL | [Data Analytics with Python](https://chanakyasreeharshag.github.io/Data%20Analytics%20with%20Python.pdf) |
 | Coursera | [Python Data Structures](https://chanakyasreeharshag.github.io/python.pdf) |
